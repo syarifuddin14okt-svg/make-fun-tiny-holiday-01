@@ -1,6 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One name, one doable ritual for today, finished before sunset.
 const line = "Pocket-Sun Day: carry something yellow, lend its warmth to one stranger with a compliment, then eat citrus outside before sunset.";
 
 const LIMIT = 140;
